@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: #ffffff;
+  color: #333;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.chat-page {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+/* Home page styling for sidebar */
+.sidebar-disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.sidebar-disabled .new-conversation-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.sidebar-title-clickable {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  padding: 8px 0;
+}
+
+.sidebar-title-clickable:hover {
+  color: #667eea;
+}
+
+.sidebar-title-clickable::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #667eea;
+  transition: width 0.3s ease;
+}
+
+.sidebar-title-clickable:hover::after {
+  width: 100%;
+}
+
